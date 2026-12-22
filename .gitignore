@@ -8,3 +8,6 @@ guia/src/.cache.*.json
 
 # image-to-3D local (etapa E2): venv proprio, fora do versionamento
 .venv-i23d/
+
+# anotações de sessão: só nesta máquina, o repositório é público (Nei, 22/12/2026)
+/handoffs/
