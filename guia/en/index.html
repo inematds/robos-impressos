@@ -210,7 +210,7 @@ details.dobra summary{color:var(--amb)}
 nav .brand,nav .links a.sec{white-space:nowrap}
 @media(max-width:1240px){nav .links .sec{display:none}}
 @media(max-width:860px){.barra{grid-template-columns:118px 1fr 50px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -252,7 +252,7 @@ nav .brand,nav .links a.sec{white-space:nowrap}
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">At a glance</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>You want to build a friendly robot at home and don’t know where to start: which parts to print, what to buy, where each wire goes. <strong>robos-impressos</strong> is a set of four robots to 3D print: a dinosaur and a 30 cm capybara that move across the floor; a 20 cm square desktop robot with a screen for a face; and a 31 cm square robot on wheels. Each has its own page, with files already positioned for printing, a shopping list with estimated prices and links, a print guide, and a wire-by-wire wiring diagram. It’s for anyone with access to a 3D printer with a 256 mm build plate who wants to build, learn, or teach robotics. It isn’t a cheap project: purchased parts alone cost between R$ 856 and R$ 2944, depending on the robot, not including filament or tools. This is phase 1: the printed body, assembled and wired. The program (movement, voice, camera, intelligence) is phase 2 and hasn’t been made yet. And an honest note: this is a digital project checked by script. No one has printed these parts yet, and the electrical setup has not been bench-tested.</p>
   <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Render of the four robots on the table and six steps: choose a model, print the parts, fit the servos, assemble the shell, swiveling head, ready for phase 2" style="display:block;width:100%"></figure>
   <p class="nota">The two banners and the robot images are renders: computer-generated images made from the project files, not photos of an assembled robot.</p>
@@ -443,6 +443,47 @@ nav .brand,nav .links a.sec{white-space:nowrap}
     <div class="card"><h3>Check</h3><p>Assembles the robot from the files, moves the joints to their limits, measures overlaps by shared volume, rebuilds the assembly part by part, and measures the unsupported area of each part.</p></div>
     <div class="card"><h3>Render</h3><p>Blender produces the images in this guide: assembled robot, four views, exploded view, skeleton, build plates, and overhang maps.</p></div>
   </div>
+</div></section>
+
+<!-- SEM-IA: São peças para imprimir em 3D e guias de montagem. Quem monta o robô não usa IA nem serviço pago. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what you need to have</h2>
+<p class="sub">The guide and the files are free, with no subscription and no usage fees. You pay for the parts: from R$ 856 to R$ 2944, depending on the robot (an estimate, with some of the prices checked on 11/14/2026). Filament and tools are separate, and you need access to a 3D printer.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 What you use</h3><p>The slicer prepares the print on your computer. To modify the parts, Python and Blender also run on it. None of this uses AI.</p></div>
+</div>
+<p class="cu-n">The 2 filament spools add up to R$ 170 to 290 in the estimate; each robot's shopping list gives the total from scratch, including tools. The square robot on wheels is the most expensive.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you print, assemble, and wire the body of one of the four robots, knowing beforehand what to buy and where each wire goes. You get everything in the list below. The files come in one folder per robot; the electronic parts, filament, and tools are up to you.</p>
+<div class="duas">
+<div class="bloco">
+<h3>To build your robot</h3>
+<ul class="lista sim">
+<li><div><strong>Package for each robot</strong><span>bundles into a single file the parts to print, the guides, and the program for the Arduino, the board that moves the servos.</span></div></li>
+<li><div><strong>Ready-to-print build plates</strong><span>provides the parts sorted by color and already arranged for a 256 mm build plate.</span></div></li>
+<li><div><strong>Shopping list</strong><span>shows what to buy, the quantity, the estimated price range, the search link, and the risks before you spend.</span></div></li>
+<li><div><strong>Print guide</strong><span>explains the order of the plates and the position, walls, and infill for each part.</span></div></li>
+<li><div><strong>Wiring diagram</strong><span>shows in a drawing and a table where each wire starts and where it ends, with precautions for the battery.</span></div></li>
+<li><div><strong>Step-by-step assembly (in Portuguese)</strong><span>teaches the assembly order, the screws for each step, and how to open the robot for maintenance.</span></div></li>
+<li><div><strong>Servo centering program</strong><span>centers the servos, the motors that move the robot's parts, before you attach the pieces.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>Test coupon</strong><span>tests holes and screws on your printer with a small part, before the long prints.</span></div></li>
+<li><div><strong>Images and assembled 3D model</strong><span>shows the robot assembled, taken apart, and from the inside, in computer-generated images.</span></div></li>
+<li><div><strong>Project plans (in Portuguese)</strong><span>covers the decisions behind each robot, the reasons for them, what's missing, and what's left for phase 2.</span></div></li>
+<li><div><strong>Part generator</strong><span>recreates the print files when you change a measurement; requires Python, a programming language.</span></div></li>
+<li><div><strong>Design checker</strong><span>checks in 11 digital tests whether the parts fit on the build plate, don't pass through each other, and whether the robot stays balanced; uses Python.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

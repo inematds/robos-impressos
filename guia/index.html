@@ -210,7 +210,7 @@ details.dobra summary{color:var(--amb)}
 nav .brand,nav .links a.sec{white-space:nowrap}
 @media(max-width:1240px){nav .links .sec{display:none}}
 @media(max-width:860px){.barra{grid-template-columns:118px 1fr 50px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -252,7 +252,7 @@ nav .brand,nav .links a.sec{white-space:nowrap}
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Você quer montar um robô simpático em casa e não sabe por onde começar: que peça imprimir, o que comprar, onde vai cada fio. O <strong>robos-impressos</strong> é um conjunto de quatro robôs para imprimir em 3D: um dinossauro e uma capivara de 30 cm, que rodam pelo chão; um robô quadrado de mesa, de 20 cm, com tela no rosto; e um robô quadrado de 31 cm, que roda. Cada um tem a sua página, com os arquivos já na posição de impressão, a lista de compras com preço estimado e link, o guia de impressão e o esquema de ligação fio a fio. Serve para quem tem acesso a uma impressora 3D com mesa de 256 mm e quer montar, aprender ou ensinar robótica. Não é um projeto barato: só as peças compradas ficam entre R$ 856 e R$ 2944, conforme o robô, sem contar filamento nem ferramentas. Esta é a fase 1: o corpo impresso, montado e ligado. O programa (andar, voz, câmera, inteligência) é a fase 2 e ainda não foi feito. E um aviso honesto: é um projeto digital conferido por script. Ninguém imprimiu estas peças ainda, e a parte elétrica não foi testada na bancada.</p>
   <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Render dos quatro robôs sobre a mesa e seis passos: escolha o modelo, imprima as peças, encaixe os servos, monte a casca, cabeça que vira, pronto para a fase 2" style="display:block;width:100%"></figure>
   <p class="nota">Os dois banners e as imagens dos robôs são renders: imagens de computador feitas a partir dos arquivos do projeto, não fotos de um robô montado.</p>
@@ -443,6 +443,47 @@ nav .brand,nav .links a.sec{white-space:nowrap}
     <div class="card"><h3>Verificar</h3><p>Monta o robô a partir dos arquivos, mexe as juntas até os limites, mede as sobreposições pelo volume em comum, refaz a montagem peça por peça e mede a área sem apoio de cada peça.</p></div>
     <div class="card"><h3>Renderizar</h3><p>O Blender produz as imagens deste guia: robô montado, quatro vistas, explodido, esqueleto, mesas e mapas de balanços.</p></div>
   </div>
+</div></section>
+
+<!-- SEM-IA: São peças para imprimir em 3D e guias de montagem. Quem monta o robô não usa IA nem serviço pago. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que você precisa ter</h2>
+<p class="sub">O guia e os arquivos são gratuitos, sem assinatura nem cobrança por uso. Você paga as peças: de R$ 856 a R$ 2944, conforme o robô (estimativa, com parte dos preços vista em 14/11/2026). Filamento e ferramentas são à parte, e você precisa ter acesso a uma impressora 3D.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 O que você usa</h3><p>O fatiador prepara a impressão no seu computador. Para mudar as peças, Python e Blender também rodam nele. Nada disso gasta IA.</p></div>
+</div>
+<p class="cu-n">Os 2 rolos de filamento somam R$ 170 a 290 na estimativa; a lista de compras de cada robô traz o total do zero, com ferramentas. O robô quadrado que roda é o mais caro.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você imprimir, montar e ligar o corpo de um dos quatro robôs, sabendo antes o que comprar e onde vai cada fio. Para isso, você recebe tudo o que está na lista abaixo. Os arquivos ficam numa pasta por robô; as peças eletrônicas, o filamento e as ferramentas são por sua conta.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Para fazer o seu robô</h3>
+<ul class="lista sim">
+<li><div><strong>Pacote de cada robô</strong><span>junta num arquivo só as peças para imprimir, os guias e o programa do Arduino, a placa que move os servos.</span></div></li>
+<li><div><strong>Mesas de impressão prontas</strong><span>traz as peças separadas por cor e já arrumadas para uma mesa de 256 mm.</span></div></li>
+<li><div><strong>Lista de compras</strong><span>mostra o que comprar, a quantidade, a faixa de preço estimada, o link de busca e os riscos antes de gastar.</span></div></li>
+<li><div><strong>Guia de impressão</strong><span>explica a ordem das mesas, a posição, as paredes e o preenchimento de cada peça.</span></div></li>
+<li><div><strong>Esquema de ligação</strong><span>mostra em desenho e tabela de onde sai e aonde chega cada fio, com cuidados para a bateria.</span></div></li>
+<li><div><strong>Montagem passo a passo</strong><span>ensina a ordem de montar, os parafusos de cada etapa e como abrir o robô para manutenção.</span></div></li>
+<li><div><strong>Programa que centra os servos</strong><span>põe no centro os servos, motores que movem as partes do robô, antes de você prender as peças.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Cupom de teste</strong><span>testa furos e parafusos na sua impressora numa peça pequena, antes das impressões longas.</span></div></li>
+<li><div><strong>Imagens e modelo 3D montado</strong><span>mostra o robô montado, aberto em partes e por dentro, em imagens de computador.</span></div></li>
+<li><div><strong>Planos do projeto</strong><span>conta as decisões de cada robô, os porquês, o que falta e o que fica para a fase 2.</span></div></li>
+<li><div><strong>Gerador de peças</strong><span>recria os arquivos de impressão quando você muda uma medida; precisa de Python, linguagem de programação.</span></div></li>
+<li><div><strong>Verificador do desenho</strong><span>confere em 11 testes digitais se as peças cabem na mesa, não se atravessam e se o robô se equilibra; usa Python.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

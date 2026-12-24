@@ -210,7 +210,7 @@ details.dobra summary{color:var(--amb)}
 nav .brand,nav .links a.sec{white-space:nowrap}
 @media(max-width:1240px){nav .links .sec{display:none}}
 @media(max-width:860px){.barra{grid-template-columns:118px 1fr 50px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -252,7 +252,7 @@ nav .brand,nav .links a.sec{white-space:nowrap}
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Quieres montar un robot simpático en casa y no sabes por dónde empezar: qué pieza imprimir, qué comprar, dónde va cada cable. <strong>robos-impressos</strong> es un conjunto de cuatro robots para imprimir en 3D: un dinosaurio y un carpincho de 30 cm, que se desplazan por el suelo; un robot cuadrado de mesa, de 20 cm, con una pantalla en la cara; y un robot cuadrado de 31 cm, con ruedas. Cada uno tiene su página, con los archivos ya en la posición de impresión, la lista de compras con precio estimado y enlace, la guía de impresión y el esquema de conexión cable por cable. Es para quien tiene acceso a una impresora 3D con una cama de 256 mm y quiere montar, aprender o enseñar robótica. No es un proyecto barato: solo las piezas compradas cuestan entre R$ 856 y R$ 2944, según el robot, sin contar el filamento ni las herramientas. Esta es la fase 1: el cuerpo impreso, montado y conectado. El programa (movimiento, voz, cámara, inteligencia) es la fase 2 y aún no está hecho. Y una advertencia honesta: es un proyecto digital verificado por un script. Nadie ha impreso estas piezas todavía, y la parte eléctrica no se ha probado en el banco de trabajo.</p>
   <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Render de los cuatro robots sobre la mesa y seis pasos: elige el modelo, imprime las piezas, encaja los servos, arma la carcasa, cabeza que gira, listo para la fase 2" style="display:block;width:100%"></figure>
   <p class="nota">Los dos banners y las imágenes de los robots son renders: imágenes de computadora hechas a partir de los archivos del proyecto, no fotos de un robot armado.</p>
@@ -443,6 +443,47 @@ nav .brand,nav .links a.sec{white-space:nowrap}
     <div class="card"><h3>Verificar</h3><p>Monta el robot a partir de los archivos, mueve las articulaciones hasta sus límites, mide las superposiciones por el volumen compartido, vuelve a montar pieza por pieza y mide el área sin apoyo de cada pieza.</p></div>
     <div class="card"><h3>Renderizar</h3><p>Blender produce las imágenes de esta guía: robot armado, cuatro vistas, vista explosionada, esqueleto, camas y mapas de voladizos.</p></div>
   </div>
+</div></section>
+
+<!-- SEM-IA: São peças para imprimir em 3D e guias de montagem. Quem monta o robô não usa IA nem serviço pago. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué necesitas tener</h2>
+<p class="sub">La guía y los archivos son gratuitos, sin suscripción ni cobro por uso. Tú pagas las piezas: de R$ 856 a R$ 2944, según el robot (estimación, con parte de los precios vistos el 14/11/2026). El filamento y las herramientas van aparte, y necesitas tener acceso a una impresora 3D.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 Lo que usas</h3><p>El laminador prepara la impresión en tu computadora. Para modificar las piezas, Python y Blender también se ejecutan en ella. Nada de esto consume IA.</p></div>
+</div>
+<p class="cu-n">Los 2 rollos de filamento suman de R$ 170 a 290 en la estimación; la lista de compras de cada robot trae el total desde cero, con herramientas. El robot cuadrado con ruedas es el más caro.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a imprimir, montar y conectar el cuerpo de uno de los cuatro robots, sabiendo de antemano qué comprar y dónde va cada cable. Para eso, recibes todo lo que está en la lista de abajo. Los archivos están en una carpeta por robot; las piezas electrónicas, el filamento y las herramientas corren por tu cuenta.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Para hacer tu robot</h3>
+<ul class="lista sim">
+<li><div><strong>Paquete de cada robot</strong><span>reúne en un solo archivo las piezas para imprimir, las guías y el programa del Arduino, la placa que mueve los servos.</span></div></li>
+<li><div><strong>Camas de impresión listas</strong><span>trae las piezas separadas por color y ya acomodadas para una cama de 256 mm.</span></div></li>
+<li><div><strong>Lista de compras</strong><span>muestra qué comprar, la cantidad, el rango de precio estimado, el enlace de búsqueda y los riesgos antes de gastar.</span></div></li>
+<li><div><strong>Guía de impresión</strong><span>explica el orden de las camas, la posición, las paredes y el relleno de cada pieza.</span></div></li>
+<li><div><strong>Esquema de conexión</strong><span>muestra en dibujo y tabla de dónde sale y adónde llega cada cable, con cuidados para la batería.</span></div></li>
+<li><div><strong>Montaje paso a paso (en portugués)</strong><span>enseña el orden de montaje, los tornillos de cada etapa y cómo abrir el robot para darle mantenimiento.</span></div></li>
+<li><div><strong>Programa que centra los servos</strong><span>pone en el centro los servos, motores que mueven las partes del robot, antes de que fijes las piezas.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué más incluye</h3>
+<ul class="lista sim">
+<li><div><strong>Cupón de prueba</strong><span>prueba agujeros y tornillos en tu impresora con una pieza pequeña, antes de las impresiones largas.</span></div></li>
+<li><div><strong>Imágenes y modelo 3D montado</strong><span>muestra el robot montado, abierto en partes y por dentro, en imágenes de computadora.</span></div></li>
+<li><div><strong>Planes del proyecto (en portugués)</strong><span>cuenta las decisiones de cada robot, los porqués, lo que falta y lo que queda para la fase 2.</span></div></li>
+<li><div><strong>Generador de piezas</strong><span>recrea los archivos de impresión cuando cambias una medida; necesita Python, un lenguaje de programación.</span></div></li>
+<li><div><strong>Verificador del diseño</strong><span>comprueba en 11 pruebas digitales si las piezas caben en la cama, no se atraviesan y si el robot mantiene el equilibrio; usa Python.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

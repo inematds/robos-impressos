@@ -64,6 +64,34 @@ A pasta [`comum/`](comum/README.md) guarda o que os robôs dividem:
 
 As decisões que valem para todos, a tabela de semelhança com as referências e o resumo da imprimibilidade estão em [PLANO.md](PLANO.md).
 
+## Quanto custa
+
+O guia e os arquivos são gratuitos, sem assinatura nem cobrança por uso. Você paga as peças: de R$ 856 a R$ 2944, conforme o robô (estimativa, com parte dos preços vista em 14/11/2026). Filamento e ferramentas são à parte, e você precisa ter acesso a uma impressora 3D.
+
+- **📦 O que você usa:** O fatiador prepara a impressão no seu computador. Para mudar as peças, Python e Blender também rodam nele. Nada disso gasta IA.
+
+## O que vem no kit
+
+Este kit serve para você imprimir, montar e ligar o corpo de um dos quatro robôs, sabendo antes o que comprar e onde vai cada fio. Para isso, você recebe:
+
+**Para fazer o seu robô**
+
+- **[Pacote de cada robô](projetos/dino/dino-stl.zip)**: junta num arquivo só as peças para imprimir, os guias e o programa do Arduino, a placa que move os servos.
+- **[Mesas de impressão prontas](projetos/capivara/mesas)**: traz as peças separadas por cor e já arrumadas para uma mesa de 256 mm.
+- **[Lista de compras](projetos/cubo/LISTA-DE-COMPRAS.md)**: mostra o que comprar, a quantidade, a faixa de preço estimada, o link de busca e os riscos antes de gastar.
+- **[Guia de impressão](projetos/cubo/IMPRIMIR.md)**: explica a ordem das mesas, a posição, as paredes e o preenchimento de cada peça.
+- **[Esquema de ligação](projetos/cubo/LIGACAO.md)**: mostra em desenho e tabela de onde sai e aonde chega cada fio, com cuidados para a bateria.
+- **[Montagem passo a passo](projetos/cubo/README.md)**: ensina a ordem de montar, os parafusos de cada etapa e como abrir o robô para manutenção.
+- **[Programa que centra os servos](projetos/dino/firmware/centrar_servos/centrar_servos.ino)**: põe no centro os servos, motores que movem as partes do robô, antes de você prender as peças.
+
+**O que vem junto**
+
+- **[Cupom de teste](comum/pecas/stl/comum-teste-encaixe.stl)**: testa furos e parafusos na sua impressora numa peça pequena, antes das impressões longas.
+- **[Imagens e modelo 3D montado](projetos/dino/imagens)**: mostra o robô montado, aberto em partes e por dentro, em imagens de computador.
+- **[Planos do projeto](projetos/dino/PLANO.md)**: conta as decisões de cada robô, os porquês, o que falta e o que fica para a fase 2.
+- **[Gerador de peças](comum/cad/gerar.py)**: recria os arquivos de impressão quando você muda uma medida; precisa de Python, linguagem de programação.
+- **[Verificador do desenho](comum/cad/verificar.py)**: confere em 11 testes digitais se as peças cabem na mesa, não se atravessam e se o robô se equilibra; usa Python.
+
 ## O processo, do início ao fim
 
 Legenda: 🧠 você · ⚙️ comando/script · 🤖 `claude -p`

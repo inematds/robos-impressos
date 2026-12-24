@@ -64,6 +64,34 @@ La carpeta [`comum/`](comum/README.md) (en portugués) contiene lo que comparten
 
 Las decisiones que se aplican a todos, la tabla de semejanza con las referencias y el resumen de imprimibilidad están en [PLANO.md](PLANO.md) (en portugués).
 
+## Cuánto cuesta
+
+La guía y los archivos son gratuitos, sin suscripción ni cobro por uso. Tú pagas las piezas: de R$ 856 a R$ 2944, según el robot (estimación, con parte de los precios vistos el 14/11/2026). El filamento y las herramientas van aparte, y necesitas tener acceso a una impresora 3D.
+
+- **📦 Lo que usas:** El laminador prepara la impresión en tu computadora. Para modificar las piezas, Python y Blender también se ejecutan en ella. Nada de esto consume IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a imprimir, montar y conectar el cuerpo de uno de los cuatro robots, sabiendo de antemano qué comprar y dónde va cada cable. Para eso, recibes lo siguiente:
+
+**Para hacer tu robot**
+
+- **[Paquete de cada robot](projetos/dino/dino-stl.zip)**: reúne en un solo archivo las piezas para imprimir, las guías y el programa del Arduino, la placa que mueve los servos.
+- **[Camas de impresión listas](projetos/capivara/mesas)**: trae las piezas separadas por color y ya acomodadas para una cama de 256 mm.
+- **[Lista de compras](projetos/cubo/LISTA-DE-COMPRAS.es.md)**: muestra qué comprar, la cantidad, el rango de precio estimado, el enlace de búsqueda y los riesgos antes de gastar.
+- **[Guía de impresión](projetos/cubo/IMPRIMIR.es.md)**: explica el orden de las camas, la posición, las paredes y el relleno de cada pieza.
+- **[Esquema de conexión](projetos/cubo/LIGACAO.es.md)**: muestra en dibujo y tabla de dónde sale y adónde llega cada cable, con cuidados para la batería.
+- **[Montaje paso a paso (en portugués)](projetos/cubo/README.md)**: enseña el orden de montaje, los tornillos de cada etapa y cómo abrir el robot para darle mantenimiento.
+- **[Programa que centra los servos](projetos/dino/firmware/centrar_servos/centrar_servos.ino)**: pone en el centro los servos, motores que mueven las partes del robot, antes de que fijes las piezas.
+
+**Qué más incluye**
+
+- **[Cupón de prueba](comum/pecas/stl/comum-teste-encaixe.stl)**: prueba agujeros y tornillos en tu impresora con una pieza pequeña, antes de las impresiones largas.
+- **[Imágenes y modelo 3D montado](projetos/dino/imagens)**: muestra el robot montado, abierto en partes y por dentro, en imágenes de computadora.
+- **[Planes del proyecto (en portugués)](projetos/dino/PLANO.md)**: cuenta las decisiones de cada robot, los porqués, lo que falta y lo que queda para la fase 2.
+- **[Generador de piezas](comum/cad/gerar.py)**: recrea los archivos de impresión cuando cambias una medida; necesita Python, un lenguaje de programación.
+- **[Verificador del diseño](comum/cad/verificar.py)**: comprueba en 11 pruebas digitales si las piezas caben en la cama, no se atraviesan y si el robot mantiene el equilibrio; usa Python.
+
 ## El proceso, de principio a fin
 
 Leyenda: 🧠 tú · ⚙️ comando/script · 🤖 `claude -p`

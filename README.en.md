@@ -64,6 +64,34 @@ The [`comum/`](comum/README.md) folder (in Portuguese) contains what the robots 
 
 The decisions that apply to all, the similarity table with the references, and the printability summary are in [PLANO.md](PLANO.md) (in Portuguese).
 
+## How much it costs
+
+The guide and the files are free, with no subscription and no usage fees. You pay for the parts: from R$ 856 to R$ 2944, depending on the robot (an estimate, with some of the prices checked on 11/14/2026). Filament and tools are separate, and you need access to a 3D printer.
+
+- **📦 What you use:** The slicer prepares the print on your computer. To modify the parts, Python and Blender also run on it. None of this uses AI.
+
+## What’s in the kit
+
+This kit helps you print, assemble, and wire the body of one of the four robots, knowing beforehand what to buy and where each wire goes. Here’s what you get:
+
+**To build your robot**
+
+- **[Package for each robot](projetos/dino/dino-stl.zip)**: bundles into a single file the parts to print, the guides, and the program for the Arduino, the board that moves the servos.
+- **[Ready-to-print build plates](projetos/capivara/mesas)**: provides the parts sorted by color and already arranged for a 256 mm build plate.
+- **[Shopping list](projetos/cubo/LISTA-DE-COMPRAS.en.md)**: shows what to buy, the quantity, the estimated price range, the search link, and the risks before you spend.
+- **[Print guide](projetos/cubo/IMPRIMIR.en.md)**: explains the order of the plates and the position, walls, and infill for each part.
+- **[Wiring diagram](projetos/cubo/LIGACAO.en.md)**: shows in a drawing and a table where each wire starts and where it ends, with precautions for the battery.
+- **[Step-by-step assembly (in Portuguese)](projetos/cubo/README.md)**: teaches the assembly order, the screws for each step, and how to open the robot for maintenance.
+- **[Servo centering program](projetos/dino/firmware/centrar_servos/centrar_servos.ino)**: centers the servos, the motors that move the robot's parts, before you attach the pieces.
+
+**What's included**
+
+- **[Test coupon](comum/pecas/stl/comum-teste-encaixe.stl)**: tests holes and screws on your printer with a small part, before the long prints.
+- **[Images and assembled 3D model](projetos/dino/imagens)**: shows the robot assembled, taken apart, and from the inside, in computer-generated images.
+- **[Project plans (in Portuguese)](projetos/dino/PLANO.md)**: covers the decisions behind each robot, the reasons for them, what's missing, and what's left for phase 2.
+- **[Part generator](comum/cad/gerar.py)**: recreates the print files when you change a measurement; requires Python, a programming language.
+- **[Design checker](comum/cad/verificar.py)**: checks in 11 digital tests whether the parts fit on the build plate, don't pass through each other, and whether the robot stays balanced; uses Python.
+
 ## The process, from start to finish
 
 Legend: 🧠 you · ⚙️ command/script · 🤖 `claude -p`
